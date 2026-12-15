@@ -1,0 +1,28 @@
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.exe
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.deps.json
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.runtimeconfig.json
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.dll
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.pdb
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfoInputs.cache
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfo.cs
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.csproj.CoreCompileInputs.cache
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.dll
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\refint\OOPPrinciples.dll
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.pdb
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.genruntimeconfig.cache
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week 5\OOPPrinciples\obj\Debug\net10.0\ref\OOPPrinciples.dll
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.exe
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.deps.json
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.runtimeconfig.json
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.dll
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.pdb
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfoInputs.cache
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfo.cs
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.csproj.CoreCompileInputs.cache
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.dll
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\refint\OOPPrinciples.dll
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.pdb
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.genruntimeconfig.cache
+C:\Users\Nitro\OneDrive\Desktop\CSharp\Week 5-20261206T012744Z-1-001\Week5\OOPPrinciples\obj\Debug\net10.0\ref\OOPPrinciples.dll
